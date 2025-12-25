@@ -12,5 +12,12 @@ function validateEmail() {
 
   if (result == false) {
     window.alert("Please enter a valid email");
+  } else {
+    showUserName(userName);
   }
+}
+
+function showUserName(userName) {
+  let showDiv = document.querySelector("#emailResult");
+  showDiv.innerHTML = userName + ",just tried to log in";
 }
